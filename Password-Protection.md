@@ -25,3 +25,7 @@ So why did I end up with this implementation? Simple, this is the most end-to-en
 Some other ideas I had are outlined below (as well as why they CANNOT work).
 1. Pass data as a url parameter - for example, `pokebin.com/abcde?pass=some_password` ; This is not secure since the password would be leaked in server logs when inspecting routing traffic. 
 2. Sending the password to the server to decrypt - This isn't secure since you never want the password to be on the server.
+
+With those two considerations in mind, I think the approach I took is the most straightforward and truly safe. 
+
+This was a fun problem to tackle! Thanks for reading this far and hopefully this encourages people to give PokeBin a try!
